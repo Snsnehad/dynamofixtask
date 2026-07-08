@@ -1,0 +1,44 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 0,
+            "failed": 2,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783533854.0141003,
+            "stop": 1783533854.056454
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.001320614999940517,
+                "start": 1783533854.0277112,
+                "stop": 1783533854.0493753,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_exists():\n>       assert Path(\"/app/report.json\").exists(), \"report.json not found\"\nE       AssertionError: report.json not found\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\nE        +      where PosixPath('/app/report.json') = Path('/app/report.json')\n\n/tests/test_outputs.py:12: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_report_contents",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.000962651000236292,
+                "start": 1783533854.0497928,
+                "stop": 1783533854.0548003,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_contents():\n>       with open(\"/app/report.json\") as f:\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n\n/tests/test_outputs.py:16: FileNotFoundError",
+                "message": "The test failed in the call phase"
+            }
+        ]
+    }
+}

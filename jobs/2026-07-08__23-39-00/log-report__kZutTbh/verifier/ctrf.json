@@ -1,0 +1,41 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 1,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783534160.2519486,
+            "stop": 1783534160.2984126
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0010758689995782333,
+                "start": 1783534160.2635722,
+                "stop": 1783534160.2666223,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_contents",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.001412823999999091,
+                "start": 1783534160.2672892,
+                "stop": 1783534160.2958064,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_contents():\n        with open(\"/app/report.json\") as f:\n            report = json.load(f)\n    \n>       assert report == EXPECTED\nE       AssertionError: assert {'top_path': ...nique_ips': 3} == {'top_path': ...nique_ips': 3}\nE         \nE         Omitting 2 identical items, use -vv to show\nE         Differing items:\nE         {'total_requests': 5} != {'total_requests': 6}\nE         Use -v to get more diff\n\n/tests/test_outputs.py:19: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
